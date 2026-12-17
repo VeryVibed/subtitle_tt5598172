@@ -1,7 +1,79 @@
 1
-00:00:01,000 --> 00:00:04,000
-Merhaba dünya
+00:00:29,182 --> 00:00:30,984
+Benim adım Jeanne Claire.
 
 2
-00:00:05,000 --> 00:00:08,000
-Bu bir test altyazısıdır.
+00:00:31,525 --> 00:00:33,747
+38 yaşındayım.
+
+3
+00:00:33,907 --> 00:00:36,370
+İki muhteşem çocukm var.
+
+4
+00:00:36,620 --> 00:00:39,673
+Elbette mükemmel baba.
+
+5
+00:00:41,124 --> 00:00:44,007
+Dentist ve tanrı gibi güzel.
+
+6
+00:00:44,678 --> 00:00:49,062
+Tüm çiftler, bazı sorunlar yaşar ama sonunda her zaman birbirimize alışıkazız.
+
+7
+00:00:49,353 --> 00:00:51,735
+Bize çok düşündüm.
+
+8
+00:00:52,276 --> 00:00:55,529
+İki aylik ayırtım gözlerimi açtı.
+
+9
+00:00:55,699 --> 00:00:58,542
+Yıllardır sizden absent olmuştum.
+
+10
+00:00:58,702 --> 00:01:00,544
+Her zaman sadece çocuklarındaydı.
+
+11
+00:01:00,704 --> 00:01:02,836
+Aksiğini hayal ediyorsundur.
+
+12
+00:01:03,086 --> 00:01:06,560
+Son olarak pelvien zeminde kas çalışmalarını başlattım.
+
+13
+00:01:06,800 --> 00:01:09,603
+Değiştim. Beni eş ol.
+
+14
+00:01:10,854 --> 00:01:13,236
+Birine tanışmak zorunda.
+
+15
+00:01:15,148 --> 00:01:17,281
+Eh? - Birine tanışmak zorunda.
+
+16
+00:01:18,702 --> 00:01:21,545
+Yanya ... başka bir kadın mı?
+
+17
+00:01:22,205 --> 00:01:23,927
+- Hamile. - Ne?
+
+18
+00:01:24,758 --> 00:01:27,681
+- Hamile tarafından kim? - Oğlan olacak.
+
+19
+00:01:27,881 --> 00:01:30,564
+- Bu ne kadar süre? - Benden.
+
+20
+00:01:31,104 --> 00:01:33,697
+- Benden bir şey mi? - Hayır, benden.
